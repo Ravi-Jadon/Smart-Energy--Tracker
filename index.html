@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Energy Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#tips">Tips</a>
+    <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section hidden">
+    <h1>Smart Energy Tracker ⚡</h1>
+    <p>Monitor and reduce your electricity usage</p>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator" class="section hidden">
+    <h2>Bill Calculator</h2>
+    <input type="number" id="units" placeholder="Enter units">
+    <button onclick="calculateBill()">Calculate</button>
+    <h3 id="result"></h3>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section hidden">
+    <h2>Usage Graph</h2>
+    <canvas id="myChart"></canvas>
+</section>
+
+<!-- TIPS -->
+<section id="tips" class="section hidden">
+    <h2>Energy Tips</h2>
+    <ul>
+        <li>Use LED bulbs</li>
+        <li>Switch off unused devices</li>
+        <li>Use solar panels</li>
+        <li>Reduce AC usage</li>
+    </ul>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
